@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<producteurs xmlns="urn:x-telepac:fr.gouv.agriculture.telepac:echange-producteur-import" xmlns:gml="http://www.opengis.net/gml">
+  <producteur numero-pacage="021000001" campagne="Courante" fichier-xsd="Echanges-producteur-import-2027-V1">
+    <demandeur>
+      <siret>73282932000074</siret>
+      <identification-societe><exploitation>Domaine d’Essai Éphémère</exploitation></identification-societe>
+    </demandeur>
+    <rpg>
+      <ilots>
+      <ilot numero-ilot="15" numero-ilot-reference="15">
+        <commune>21999</commune>
+        <parcelles>
+        <parcelle>
+          <descriptif-parcelle numero-parcelle="1">
+            <culture-principale production-semences="false"><code-culture>VRC</code-culture><precision>001</precision></culture-principale>
+            <agri-bio conduite-bio="true" type-conduite-bio="AB" conduite-maraichage="false"/>
+          </descriptif-parcelle>
+          <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>840000.00,6660000.00 840100.00,6660000.00 840100.00,6660080.00 840000.00,6660080.00 840000.00,6660000.00</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+          <surface-admissible>80</surface-admissible>
+        </parcelle>
+        </parcelles>
+      </ilot>
+      <ilot numero-ilot="12" numero-ilot-reference="12">
+        <commune>21999</commune>
+        <parcelles>
+        <parcelle>
+          <descriptif-parcelle numero-parcelle="2">
+            <culture-principale production-semences="false"><code-culture>VRC</code-culture><precision>001</precision></culture-principale>
+            <agri-bio conduite-bio="true" type-conduite-bio="AB" conduite-maraichage="false"/>
+          </descriptif-parcelle>
+          <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>840110.00,6660000.00 840160.00,6660000.00 840160.00,6660080.00 840110.00,6660080.00 840110.00,6660000.00</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs><gml:innerBoundaryIs><gml:LinearRing><gml:coordinates>840130.00,6660030.00 840140.00,6660030.00 840140.00,6660040.00 840130.00,6660040.00 840130.00,6660030.00</gml:coordinates></gml:LinearRing></gml:innerBoundaryIs></gml:Polygon></geometrie>
+          <surface-admissible>35</surface-admissible>
+        </parcelle>
+        </parcelles>
+      </ilot>
+      <ilot numero-ilot="14" numero-ilot-reference="14">
+        <commune>21999</commune>
+        <parcelles>
+        <parcelle>
+          <descriptif-parcelle numero-parcelle="1">
+            <culture-principale production-semences="false"><code-culture>VRC</code-culture><precision>001</precision></culture-principale>
+            <agri-bio conduite-bio="true" type-conduite-bio="AB" conduite-maraichage="false"/>
+          </descriptif-parcelle>
+          <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>840200.00,6660000.00 840208.00,6660000.00 840208.00,6660036.00 840200.00,6660036.00 840200.00,6660000.00</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+          <surface-admissible>3</surface-admissible>
+        </parcelle>
+        <parcelle>
+          <descriptif-parcelle numero-parcelle="2">
+            <culture-principale production-semences="false"><code-culture>VRC</code-culture><precision>001</precision></culture-principale>
+            <agri-bio conduite-bio="true" type-conduite-bio="AB" conduite-maraichage="false"/>
+          </descriptif-parcelle>
+          <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>840200.00,6660036.00 840208.00,6660036.00 840208.00,6660090.00 840200.00,6660090.00 840200.00,6660036.00</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+          <surface-admissible>4</surface-admissible>
+        </parcelle>
+        </parcelles>
+      </ilot>
+      <ilot numero-ilot="31" numero-ilot-reference="31">
+        <commune>21999</commune>
+        <parcelles>
+        <parcelle>
+          <descriptif-parcelle numero-parcelle="1">
+            <culture-principale production-semences="false"><code-culture>VRC</code-culture><precision>001</precision></culture-principale>
+            <agri-bio conduite-bio="true" type-conduite-bio="AB" conduite-maraichage="false"/>
+          </descriptif-parcelle>
+          <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>840400.00,6660000.00 840450.00,6660000.00 840450.00,6660030.00 840400.00,6660030.00 840400.00,6660000.00</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+          <surface-admissible>15</surface-admissible>
+        </parcelle>
+        </parcelles>
+      </ilot>
+      </ilots>
+    </rpg>
+  </producteur>
+</producteurs>

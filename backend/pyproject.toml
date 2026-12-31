@@ -1,0 +1,40 @@
+[project]
+name = "registre-phytosanitaire"
+version = "1.0.0"
+description = "Registre phytosanitaire numérique auto-hébergé"
+license = "AGPL-3.0-only"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20,<2",
+    "argon2-cffi>=25.1,<26",
+    "fastapi>=0.168,<0.169",
+    "reportlab>=5.2,<6",
+    "sqlalchemy>=2.1,<2.2",
+    # L'image slim n'embarque pas la base des fuseaux horaires.
+    "tzdata",
+    "uvicorn>=0.58,<0.59",
+]
+
+[dependency-groups]
+dev = ["httpx2", "pypdf>=7.4,<8", "pytest>=9,<10", "ruff>=0.17,<0.18"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["error::sqlalchemy.exc.SAWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]

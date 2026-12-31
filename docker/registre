@@ -1,0 +1,32 @@
+#!/bin/sh
+# Lance l'application sous l'identité du propriétaire de /data, jamais en root.
+# Les fichiers écrits dans le dossier du NAS appartiennent ainsi à la bonne personne.
+set -e
+# Le registre contient des données personnelles : illisible pour les autres utilisateurs du NAS.
+umask 077
+cd /app
+
+if [ "$(id -u)" = 0 ]; then
+    proprietaire=$(stat -c %u /data)
+    groupe=$(stat -c %g /data)
+    if [ "$proprietaire" = 0 ]; then
+        # Dossier créé par Docker ou par l'administrateur : on le confie à l'application.
+        proprietaire=1000
+        groupe=1000
+        chown -R 1000:1000 /data || {
+            echo "Le dossier de données appartient à root et ne peut pas être confié à l'application. Reprenez le fichier compose.yaml à jour." >&2
+            exit 1
+        }
+    fi
+    identite="setpriv --reuid=$proprietaire --regid=$groupe --clear-groups"
+    $identite true 2>/dev/null || {
+        echo "Le conteneur ne peut pas changer d'utilisateur. Reprenez le fichier compose.yaml à jour." >&2
+        exit 1
+    }
+fi
+
+$identite test -w /data || {
+    echo "Écriture impossible dans le dossier de données. Donnez les droits de lecture et d'écriture à son propriétaire (identifiant $(stat -c %u /data))." >&2
+    exit 1
+}
+exec $identite python -m app.cli "$@"

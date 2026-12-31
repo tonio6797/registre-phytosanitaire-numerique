@@ -1,0 +1,29 @@
+ID_campagne	Code_AMM	Biocontrole	Type_dose	Id_culture	Culture	Id_cible	Cible	Id_Segment	Segment	Dose_ref	Id_unite_dose_ref	Unite_dose_ref	Volume_Max_Bouillie	Date_correction	Description_correction
+2026	2000018	1	TC	1194	Vigne	1	Acariens	S4	"Insecticides acaricides"	20	U1	KG/HA			
+2026	2000018	1	TC	1194	Vigne	47	Erinose	S4	"Insecticides acaricides"	20	U1	KG/HA			
+2026	2000018	1	TC	1194	Vigne	51	Excoriose	S5	"Fongicides bactericides"	12.5	U1	KG/HA	1000		
+2026	2000018	1	TC	1194	Vigne	106	Oïdium(s)	S5	"Fongicides bactericides"	12.5	U1	KG/HA			
+2026	2000327	0	TC	1194	Vigne	5	Adventices	S3	Herbicides	0.5	U3	L/HA			
+2026	2000327	0	TC	1194	Vigne	46	Epamprage	S3	Herbicides	0.3	U4	L/HL	300		
+2026	2090063	0	TC	1194	Vigne	15	"Black rot"	S5	"Fongicides bactericides"	0.12	U1	KG/HA			
+2026	2090063	0	TC	1194	Vigne	106	Oïdium(s)	S5	"Fongicides bactericides"	0.16	U1	KG/HA			
+2026	2090063	0	TC	1194	Vigne	139	"Rougeot parasitaire"	S5	"Fongicides bactericides"	0.16	U1	KG/HA			
+2026	2090126	0	TC	1194	Vigne	92	Mildiou(s)	S5	"Fongicides bactericides"	4.5	U3	L/HA			
+2026	2110101	0	TC	1194	Vigne	5	Adventices	S3	Herbicides	0.8	U3	L/HA			
+2026	2110101	0	TC	1194	Vigne	46	Epamprage	S3	Herbicides	0.8	U3	L/HA			
+2026	2180657	0	TC	1194	Vigne	92	Mildiou(s)	S5	"Fongicides bactericides"	3.75	U1	KG/HA			
+2026	2250161	0	TC	1194	Vigne	12	Bactéries	S5	"Fongicides bactericides"	5	U1	KG/HA			
+2026	2250161	0	TC	1194	Vigne	92	Mildiou(s)	S5	"Fongicides bactericides"	5	U1	KG/HA			
+2026	9300571	0	TC	1194	Vigne	12	Bactéries	S5	"Fongicides bactericides"	20	U1	KG/HA			
+2026	9300571	0	TC	1194	Vigne	92	Mildiou(s)	S5	"Fongicides bactericides"	7.5	U1	KG/HA			
+2026	9700401	0	TC	1194	Vigne	12	Bactéries	S5	"Fongicides bactericides"	11.4	U1	KG/HA			
+2026	9700401	0	TC	1194	Vigne	92	Mildiou(s)	S5	"Fongicides bactericides"	3	U1	KG/HA			
+2026	2000018	1	TC	1194	Vigne			S5	"Fongicides bactericides"	12.5	U1	KG/HA	1000		
+2026	2000327	0	TC	1194	Vigne			S3	Herbicides	0.5	U3	L/HA			
+2026	2090063	0	TC	1194	Vigne			S5	"Fongicides bactericides"	0.12	U1	KG/HA			
+2026	2090126	0	TC	1194	Vigne			S5	"Fongicides bactericides"	4.5	U3	L/HA			
+2026	2110101	0	TC	1194	Vigne			S3	Herbicides	0.8	U3	L/HA			
+2026	2180657	0	TC	1194	Vigne			S5	"Fongicides bactericides"	3.75	U1	KG/HA			
+2026	2250161	0	TC	1194	Vigne			S5	"Fongicides bactericides"	5	U1	KG/HA			
+2026	9300571	0	TC	1194	Vigne			S5	"Fongicides bactericides"	7.5	U1	KG/HA			
+2026	9700401	0	TC	1194	Vigne			S5	"Fongicides bactericides"	3	U1	KG/HA			

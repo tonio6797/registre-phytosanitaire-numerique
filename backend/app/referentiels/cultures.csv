@@ -1,0 +1,376 @@
+code_dgal;nom;code_oepp;non_agricole;reference_bbch
+20501;Oranger;CIDSI;;Agrumes
+20502;Citronnier;CIDLI;;Agrumes
+20503;Cédratier;CIDME;;Agrumes
+20504;Pamplemoussier;CIDGR;;Agrumes
+20505;Mandarinier;CIDRE;;Agrumes
+20506;Clémentinier;CIDRE;;Agrumes
+20507;Limettier;CIDLM;;Agrumes
+20508;Kumquat;FOLJA;;Agrumes
+21001;Amandier;PRNDU;;Plantes pérennes
+21501;Cassissier;RIBNI;;Cassissier
+21502;Myrtillier;VACCO;;Cassissier
+21503;Groseillier;RIBRU;;Cassissier
+21504;Sureau noir;SAMNI;;Cassissier
+21505;Airelle;VACMA;;Cassissier
+21506;Eglantier-Cynorrhodon;ROSCN;;Cassissier
+21507;Azerolier;CSCAZ;;Cassissier
+22001;Cerisier;PRNCE;;Fruits à noyau
+22002;Cerisier (griotte);PRNCE;;Fruits à noyau
+22501;Châtaignier;CSNSA;;Plantes pérennes
+23001;Figuier;FIUCA;;Plantes pérennes
+23501;Framboisier;RUBID;;Plantes pérennes
+23502;Mûrier des haies;RUBFR;;Plantes pérennes
+23503;Mûrier noir;MORNI;;Plantes pérennes
+26001;Pommier;MABSD;;Fruits à pépins
+26002;Poirier;PYUCO;;Fruits à pépins
+26003;Cognassier;CYDOB;;Fruits à pépins
+26004;Néflier;MSPGE;;Fruits à pépins
+26005;Nashi;PYUPC;;Fruits à pépins
+26006;Pommette;MABSY;;Fruits à pépins
+28001;Grenadier;PUNGR;;Plantes pérennes
+27501;Plaqueminier Kaki;DOSKA;;Plantes pérennes
+20201;Kiwaï;ATIAR;;Plantes pérennes
+20101;Kiwi;ATIDE;;Plantes pérennes
+20102;Kiwi jaune;ATICH;;Plantes pérennes
+24001;Noisetier;CYLAV;;Plantes pérennes
+24501;Noyer commun;IUGRE;;Plantes pérennes
+24502;Noyer noir;IUGNI;;Plantes pérennes
+24503;Noyer de Hinds;IUGHI;;Plantes pérennes
+25001;Olivier;OLVEU;;Olivier
+25501;Pêcher;PRNPS;;Fruits à noyau
+25502;Abricotier;PRNAR;;Fruits à noyau
+25503;Nectarinier;PRNPN;;Fruits à noyau
+28501;Pistachier;PIAVE;;Plantes pérennes
+26501;Prunier;PRNDO;;Fruits à noyau
+26502;Jujubier;ZIPJU;;Fruits à noyau
+26503;Prunier Reine-Claude;PRNDI;;Fruits à noyau
+26504;Quetschiers;PRNDO;;Fruits à noyau
+26505;Mirabellier;PRNDS;;Fruits à noyau
+26506;Prunier d'Ente;PRNDO;;Fruits à noyau
+61001;Artichaut;CYUSC;;Autres cultures (hors graminées et plantes pérennes)
+61002;Cardon;CYUCA;;Autres cultures (hors graminées et plantes pérennes)
+61501;Asperge;ASPOF;;Asperge
+61701;Betterave potagère;BEAVD;;Betteraves
+62001;Carotte;DAUCS;;Espèces à racines et tubercules
+62501;Céleri-rave;APUGR;;Espèces à racines et tubercules
+62002;Panais;PAVSA;;Espèces à racines et tubercules
+62003;Raifort;RAPSN;;Espèces à racines et tubercules
+62004;Topinambour;HELTU;;Espèces à racines et tubercules
+62005;Persil à grosse racine;PARCT;;Espèces à racines et tubercules
+69001;Salsifis;TROPS;;Espèces à racines et tubercules
+69002;Scorsonère;SCVHI;;Espèces à racines et tubercules
+62502;Céleri-branche;APUGV;;Autres cultures (hors graminées et plantes pérennes)
+62503;Fenouil commun;FOEVU;;Autres cultures (hors graminées et plantes pérennes)
+62504;Rhubarbe;RHERH;;Autres cultures (hors graminées et plantes pérennes)
+63001;Champignons de couche;1AGARG;;
+63002;Champignons sauvages;1BASIP;;
+63601;Endive;CICIF;;Légumes feuilles pommés
+63602;Pissenlit;TAROF;;Espèces à racines et tubercules
+63603;Barbe de capucin;CICIN;;Espèces à racines et tubercules
+63501;Chicorées à café;CICIS;;Espèces à racines et tubercules
+63502;Chicorées Witloof;CICIF;;Espèces à racines et tubercules
+64101;Chou-fleur;BRSOB;;Chou-fleur
+64102;Chou romanesco;BRSOB;;Chou-fleur
+64103;Brocoli;BRSOK;;Brocoli
+64201;Chou vert (type non pommés);BRSOA;;Légumes feuilles non pommés
+64202;Chou chinois;BRSPK;;Légumes feuilles pommés
+64203;Chou kale;BRSOA;;Légumes feuilles non pommés
+64301;Chou pommé;BRSOL;;Légumes feuilles pommés
+64302;Chou de Bruxelles;BRSOF;;Choux de Bruxelles
+64401;Chou-rave;BRSOG;;Espèces à racines et tubercules
+64601;Cresson alenois;LEPSA;;Autres cultures (hors graminées et plantes pérennes)
+64701;Cresson de fontaine;NAAOF;;Autres cultures (hors graminées et plantes pérennes)
+63201;Concombre;CUMSA;;Cucurbitacées
+63202;Courgette;CUUPG;;Cucurbitacées
+63203;Cornichon;CUMSA;;Cucurbitacées
+63204;Pâtissons;CUUPM;;Autres cultures (hors graminées et plantes pérennes)
+63205;Chayottes;SEHED;;Autres cultures (hors graminées et plantes pérennes)
+63206;Christophines;SEHED;;Autres cultures (hors graminées et plantes pérennes)
+67501;Melon;CUMME;;Cucurbitacées
+67502;Pastèque;CITLA;;Cucurbitacées
+67503;Potiron;CUUMA;;Cucurbitacées
+67504;Courge butternut;CUUPE;;Cucurbitacées
+67505;Potimarrons;CUUPE;;Cucurbitacées
+67506;Courges musquées;CUUMO;;Cucurbitacées
+67507;Courge spaghetti;CUUPE;;Cucurbitacées
+65001;Epinard;SPQOL;;Légumes feuilles non pommés
+65002;Bettes;BEAMA;;Légumes feuilles non pommés
+65003;Pourpier;POROL;;Légumes feuilles non pommés
+65501;Fraisier;1FRAG;;Fraisier
+65701;Pois écossé frais;PIBSX;;Pois
+65702;Pois sabre;CNAGL;;Pois
+65703;Flageolet;PHSVX;;Haricots
+65704;Fève;VICFX;;Fèves et féveroles
+65705;Lima;PHSLU;;Autres cultures (hors graminées et plantes pérennes)
+65706;Niébé;VIGSI;;Autres cultures (hors graminées et plantes pérennes)
+65601;Haricot vert;PHSVX;;Haricots
+65602;Haricot commun;PHSVX;;Haricots
+65603;Haricot d'Espagne;PHSCO;;Haricots
+65604;Doliques;VIGSQ;;Autres cultures (hors graminées et plantes pérennes)
+65605;Fève de soja;GLXMA;;Autres cultures (hors graminées et plantes pérennes)
+65606;Pois mange-tout;PIBSZ;;Pois
+66001;Laitue pommée;LACSA;;Légumes feuilles pommés
+66002;Laitue non pommée;LACSA;;Légumes feuilles non pommés
+66003;Chicorée-Scarole;CICEL;;Légumes feuilles non pommés
+66004;Chicorée-Frisée;CICEC;;Légumes feuilles non pommés
+66005;Mâche;VLLLO;;Légumes feuilles non pommés
+66006;Roquette;ERUVE;;Légumes feuilles non pommés
+65801;Fève sèche;VICFX;;Fèves et féveroles
+65802;Haricot secs;PHSVX;;Haricots
+65803;Pois sec;PIBSX;;Pois
+65804;Pois chiche;CIEAR;;Pois
+65805;Lentille sèche;LENCU;;Autres cultures (hors graminées et plantes pérennes)
+65806;Lentille corail;LENCU;;Autres cultures (hors graminées et plantes pérennes)
+66601;Maïs doux;ZEAMS;;Maïs
+67701;Navet;BRSRR;;Espèces à racines et tubercules
+67702;Rutabaga;BRSNA;;Espèces à racines et tubercules
+67703;Radis;RAPSR;;Espèces à racines et tubercules
+67704;Radis noir;RAPSN;;Espèces à racines et tubercules
+68001;Oignon;ALLCE;;Oignon
+68002;Ail;ALLSA;;Oignon
+68003;Echalote;ALLAS;;Oignon
+68401;Poireau;ALLPO;;Poireau
+68402;Oignon de printemps;ALLCE;;Oignon
+68403;Ciboule;ALLFI;;Oignon
+68601;Poivron;CPSAN;;Aubergine
+68602;Piment;CPSAN;;Aubergine
+56501;Pomme de terre;SOLTU;;Pomme de terre
+69501;Tomate;LYPES;;Tomate
+69502;Aubergine;SOLME;;Aubergine
+30501;Ananas;ANHCO;;Autres cultures (hors graminées et plantes pérennes)
+31001;Avocatier;PEBAM;;Autres cultures (hors graminées et plantes pérennes)
+31501;Bananier;MUBPA;;Bananier
+31502;Bananier plantain;MUBPK;;Bananier
+36501;Cacaoyer;THOCA;;Plantes pérennes
+37001;Caféier d'Arabie;COFAR;;Plantes pérennes
+32001;Canne à sucre;SACOF;;Autres cultures (hors graminées et plantes pérennes)
+32501;Carambole;ALLAM;;Plantes pérennes
+33005;Ramboutan;NEELA;;Plantes pérennes
+37501;Cocotier à noix de coco;CCNNU;;Plantes pérennes
+33001;Corossol;ANUMU;;Plantes pérennes
+33002;Cherimole;ANUCH;;Plantes pérennes
+33003;Arbre à pain;ABFAL;;Plantes pérennes
+33004;Fruit du jacquier;ABFHE;;Plantes pérennes
+38501;Figuier de Barbarie;OPUFI;;Plantes pérennes
+38502;Pitayas;HCRUN;;Plantes pérennes
+34001;Fruit de la passion;PAQCO;;Plantes pérennes
+34002;Grenadille;PAQED;;Plantes pérennes
+34003;Barbadine;PAQQU;;Plantes pérennes
+30201;Gombo;ABMES;;Autres cultures (hors graminées et plantes pérennes)
+34501;Goyavier;PSIGU;;Plantes pérennes
+30101;Igname;DIUES;;Autres cultures (hors graminées et plantes pérennes)
+30102;Marantes arundinacées - Arrow root;MARAR;;Autres cultures (hors graminées et plantes pérennes)
+30103;Manioc;MANES;;Autres cultures (hors graminées et plantes pérennes)
+30104;Patate douce;IPOBA;;Autres cultures (hors graminées et plantes pérennes)
+30105;Songe;CXSES;;Autres cultures (hors graminées et plantes pérennes)
+30106;Dachine;CXSES;;Autres cultures (hors graminées et plantes pérennes)
+35001;Litchi;LIHCH;;Plantes pérennes
+35002;Longanis;DMCLO;;Plantes pérennes
+38101;Manguier;MNGIN;;Plantes pérennes
+35501;Palmiers alimentaires pour cœurs de palmiers;ETQED;;Plantes pérennes
+35601;Palmier-dattier;PHXDA;;Plantes pérennes
+35602;Palmier-pêche;BCTGA;;Plantes pérennes
+36002;Mangoustans;GANMA;;Plantes pérennes
+36001;Papayer;CIAPA;;Plantes pérennes
+56001;Arachide;ARHHY;;Arachide
+51001;Avoine;AVESA;;Céréales à paille
+50501;Betterave à sucre ou industrielle;BEAVA;;Betteraves
+50502;Betterave fourragère;BEAVC;;Betteraves
+51002;Blé;TRZAX;;Céréales à paille
+51003;Blé dur;TRZDU;;Céréales à paille
+51004;Triticale;TTLSO;;Céréales à paille
+51005;Epeautre;TRZSP;;Céréales à paille
+51006;Tritordeum;TTOSS;;Céréales à paille
+51007;Blé amidonnier;TRZDI;;Céréales à paille
+51008;Petit épeautre;TRZMO;;Céréales à paille
+51009;Grand épeautre;TRZSP;;Céréales à paille
+51501;Chanvre;CNISA;;Autres cultures (hors graminées et plantes pérennes)
+59501;Cotonnier;GOSSS;;Autres cultures (hors graminées et plantes pérennes)
+52001;Colza;BRSNN;;Colza
+52002;Cameline;CMASA;;Autres cultures (hors graminées et plantes pérennes)
+52003;Moutarde;SINAL;;Autres cultures (hors graminées et plantes pérennes)
+52004;Navette;BRSSP;;Autres cultures (hors graminées et plantes pérennes)
+52005;Bourrache;BOROF;;Autres cultures (hors graminées et plantes pérennes)
+52006;Sésame;SEGIN;;Autres cultures (hors graminées et plantes pérennes)
+52007;Lin (pour grain);LIUUT;;Autres cultures (hors graminées et plantes pérennes)
+52501;Pois protéagineux;PIBSX;;Pois
+52502;Pois fourrager;PIBSA;;Pois
+52503;Féverole;VICFM;;Fèves et féveroles
+52504;Lupin;LUPAN;;Autres cultures (hors graminées et plantes pérennes)
+53001;Ray Grass;LOLPE;;Graminées
+53002;Fétuque;FESPR;;Graminées
+53003;Brome;BROSE;;Graminées
+53004;Fléole;PHLPR;;Graminées
+53501;Houblon;HUMLU;;Houblon
+55001;Lin (pour fibre);LIUUT;;Autres cultures (hors graminées et plantes pérennes)
+54501;Luzerne;MEDSA;;Autres cultures (hors graminées et plantes pérennes)
+54502;Trèfles;TRFCA;;Autres cultures (hors graminées et plantes pérennes)
+54503;Vesce;VICSA;;Autres cultures (hors graminées et plantes pérennes)
+54504;Sainfoin;ONBVI;;Autres cultures (hors graminées et plantes pérennes)
+54505;Lotier;LOTCO;;Autres cultures (hors graminées et plantes pérennes)
+55501;Maïs;ZEAMX;;Maïs
+55502;Millet;PANMI;;Céréales à paille
+55503;Moha;SETIM;;Céréales à paille
+55504;Miscanthus;MISSI;;Graminées
+55601;Sorgho;SORVU;;Maïs
+51010;Orge;HORVX;;Céréales à paille
+51011;Quinoa;CHEQU;;Autres cultures (hors graminées et plantes pérennes)
+57501;Riz;ORYSA;;Riz
+51101;Sarrasin;FAGES;;Autres cultures (hors graminées et plantes pérennes)
+51102;Amarante;AMACA;;Autres cultures (hors graminées et plantes pérennes)
+51012;Seigle;SECCE;;Céréales à paille
+58001;Soja;GLXMA;;Soja
+58501;Tabac;NIOTA;;Tabac
+59001;Tournesol;HELAN;;Tournesol
+54101;Jâchère;3GREFO;;
+54102;Cultures intermédiaires;3INTCO;;
+57001;Prairies;3GRLC;;Graminées
+72001;Cultures ornementales (terrestres);3ORTC;;Autres cultures (hors graminées et plantes pérennes)
+72002;Cultures ornementales (aquatiques);3ORQC;;Autres cultures (hors graminées et plantes pérennes)
+42001;Plantations forestières;3FORC;X;Plantes pérennes
+85001;Gazons de placage;3AMGC;;Graminées
+85002;Zones engazonnées d'ornement ou d'agrément;3AMGC;X;Graminées
+73001;Rosier;ROSSS;;Autres cultures (hors graminées et plantes pérennes)
+91001;Absinthe grande;ARTAB;;Autres cultures (hors graminées et plantes pérennes)
+91002;Absinthe petite;ARTAB;;Autres cultures (hors graminées et plantes pérennes)
+91003;Achillée millefeuille;ACHMI;;Autres cultures (hors graminées et plantes pérennes)
+91004;Aneth;AFEGR;;Autres cultures (hors graminées et plantes pérennes)
+91005;Angélique;ANKAR;;Autres cultures (hors graminées et plantes pérennes)
+91006;Anis vert;PIMAN;;Autres cultures (hors graminées et plantes pérennes)
+91007;Anthyllis vulnéraire;AYLVU;;Autres cultures (hors graminées et plantes pérennes)
+91008;Armoise;ARTVU;;Autres cultures (hors graminées et plantes pérennes)
+91009;Arnica;ARXMO;;Autres cultures (hors graminées et plantes pérennes)
+91010;Reine des prés;FIIUL;;Autres cultures (hors graminées et plantes pérennes)
+91011;Renouée des teinturiers;POLTI;;Autres cultures (hors graminées et plantes pérennes)
+91012;Rhubarbe des jardins;RHERP;;Autres cultures (hors graminées et plantes pérennes)
+91013;Rhubarbe officinale;RHEPA;;Autres cultures (hors graminées et plantes pérennes)
+91014;Romarin;RMSOF;;Autres cultures (hors graminées et plantes pérennes)
+91015;Rue officinale;RUAGR;;Autres cultures (hors graminées et plantes pérennes)
+91016;Safran;CVOSA;;Autres cultures (hors graminées et plantes pérennes)
+91017;Santoline;1SNTG;;Autres cultures (hors graminées et plantes pérennes)
+91018;Saponaire officinale;SAWOF;;Autres cultures (hors graminées et plantes pérennes)
+91019;Sarriette annuelle;STIHO;;Autres cultures (hors graminées et plantes pérennes)
+91020;Baies roses;SCITE;;Autres cultures (hors graminées et plantes pérennes)
+91021;Sarriette des montagnes;STIMO;;Autres cultures (hors graminées et plantes pérennes)
+91022;Sauge officinale;SALOF;;Autres cultures (hors graminées et plantes pérennes)
+91023;Sauge sclarée;SALSC;;Autres cultures (hors graminées et plantes pérennes)
+91024;Scrofulaire noueuse;SCUNO;;Autres cultures (hors graminées et plantes pérennes)
+91025;Scutellaire à casques;SCDGA;;Autres cultures (hors graminées et plantes pérennes)
+91026;Serpolet;THYSE;;Autres cultures (hors graminées et plantes pérennes)
+91027;Sisymbre officinal;SSYOF;;Autres cultures (hors graminées et plantes pérennes)
+91028;Solidage du Canada;SOOCA;;Autres cultures (hors graminées et plantes pérennes)
+91029;Souci officinal;CLDOF;;Autres cultures (hors graminées et plantes pérennes)
+91030;Stevia;SVARE;;Autres cultures (hors graminées et plantes pérennes)
+91031;Ballote fétide;BLLNF;;Autres cultures (hors graminées et plantes pérennes)
+91032;Tagete;TAGMI;;Autres cultures (hors graminées et plantes pérennes)
+91033;Tanaisie;CHYVU;;Autres cultures (hors graminées et plantes pérennes)
+91034;Thym;THYVU;;Autres cultures (hors graminées et plantes pérennes)
+91035;Tilleul;1TILG;;Autres cultures (hors graminées et plantes pérennes)
+91036;Valériane;VALOF;;Autres cultures (hors graminées et plantes pérennes)
+91037;Vanille;VANPL;;Autres cultures (hors graminées et plantes pérennes)
+91038;Véronique;VEROF;;Autres cultures (hors graminées et plantes pérennes)
+91039;Verveine;ALYTR;;Autres cultures (hors graminées et plantes pérennes)
+91040;Vétiver;VEIZI;;Autres cultures (hors graminées et plantes pérennes)
+91041;Balsamite;CHYBA;;Autres cultures (hors graminées et plantes pérennes)
+91042;Violette odorante;VIOOD;;Autres cultures (hors graminées et plantes pérennes)
+91043;Sésame;SEGIN;;Autres cultures (hors graminées et plantes pérennes)
+91044;Ricin;RIICO;;Autres cultures (hors graminées et plantes pérennes)
+91045;Gingembre;ZINOF;;Autres cultures (hors graminées et plantes pérennes)
+91046;Basilic;OCIBA;;Autres cultures (hors graminées et plantes pérennes)
+91047;Belladone;ATRBE;;Autres cultures (hors graminées et plantes pérennes)
+91048;Bleuet;CENCY;;Autres cultures (hors graminées et plantes pérennes)
+91049;Bouillon blanc;1VESG;;Autres cultures (hors graminées et plantes pérennes)
+91050;Camomille des teinturiers;ANTTI;;Autres cultures (hors graminées et plantes pérennes)
+91051;Camomille grande;CHYPA;;Autres cultures (hors graminées et plantes pérennes)
+91052;Camomille romaine;ANTNO;;Autres cultures (hors graminées et plantes pérennes)
+91053;Capucine;TOPMA;;Autres cultures (hors graminées et plantes pérennes)
+91054;Cardamome;ETACA;;Autres cultures (hors graminées et plantes pérennes)
+91055;Carthame des teinturiers;CAUTI;;Autres cultures (hors graminées et plantes pérennes)
+91056;Carvi;CRYCA;;Autres cultures (hors graminées et plantes pérennes)
+91057;Cataire;NEPCA;;Autres cultures (hors graminées et plantes pérennes)
+91058;Céleri à couper;APUGS;;Autres cultures (hors graminées et plantes pérennes)
+91059;Cerfeuil;ANRCE;;Autres cultures (hors graminées et plantes pérennes)
+91060;Chardon Marie;SLYMA;;Autres cultures (hors graminées et plantes pérennes)
+91061;Chènevis;CNISA;;Autres cultures (hors graminées et plantes pérennes)
+91062;Ciboulette;ALLSC;;Autres cultures (hors graminées et plantes pérennes)
+91063;Citronnelle de Madagascar;CYGCI;;Autres cultures (hors graminées et plantes pérennes)
+91064;Consoude;SYMOF;;Autres cultures (hors graminées et plantes pérennes)
+91065;Coquelicot;PAPRH;;Autres cultures (hors graminées et plantes pérennes)
+91066;Coréopsis des teinturiers;CRLTI;;Autres cultures (hors graminées et plantes pérennes)
+91067;Coriandre;CORSA;;Autres cultures (hors graminées et plantes pérennes)
+91068;Cosmos orange;CMSSU;;Autres cultures (hors graminées et plantes pérennes)
+91069;Cranson officinal;CCLOF;;Autres cultures (hors graminées et plantes pérennes)
+91070;Cumin;CVUCY;;Autres cultures (hors graminées et plantes pérennes)
+91071;Curcuma;CURLO;;Autres cultures (hors graminées et plantes pérennes)
+91072;Datura stramoine;DATST;;Autres cultures (hors graminées et plantes pérennes)
+91073;Digitale laineuse;DIKLA;;Autres cultures (hors graminées et plantes pérennes)
+91074;Echinacée;1ECEG;;Autres cultures (hors graminées et plantes pérennes)
+91075;Epilobe à petites fleurs;EPISS;;Autres cultures (hors graminées et plantes pérennes)
+91076;Estragon;ARTDR;;Autres cultures (hors graminées et plantes pérennes)
+91077;Fenouil doux;FOEVU;;Autres cultures (hors graminées et plantes pérennes)
+91078;Fenouil amer;FOEVU;;Autres cultures (hors graminées et plantes pérennes)
+91079;Fenugrec;TRKFG;;Autres cultures (hors graminées et plantes pérennes)
+91080;Ficaire;FICVE;;Autres cultures (hors graminées et plantes pérennes)
+91081;Fumeterre officinale;FUMOF;;Autres cultures (hors graminées et plantes pérennes)
+91082;Galéga officinal;GAGOF;;Autres cultures (hors graminées et plantes pérennes)
+91083;Garance des teinturiers;RBITI;;Autres cultures (hors graminées et plantes pérennes)
+91084;Gaude;RESLT;;Autres cultures (hors graminées et plantes pérennes)
+91085;Genêt des teinturiers;GENTI;;Autres cultures (hors graminées et plantes pérennes)
+91086;Géranium rosat;PELGV;;Autres cultures (hors graminées et plantes pérennes)
+91087;Ginkgo;GIKBI;;Autres cultures (hors graminées et plantes pérennes)
+91088;Ginseng;PNXGI;;Autres cultures (hors graminées et plantes pérennes)
+91089;Grindélia;1GRNG;;Autres cultures (hors graminées et plantes pérennes)
+91090;Guimauve;ALGOF;;Autres cultures (hors graminées et plantes pérennes)
+91091;Hamamélis;HAMVI;;Autres cultures (hors graminées et plantes pérennes)
+91092;Hysope;HYSOF;;Autres cultures (hors graminées et plantes pérennes)
+91093;Immortelle d’Italie;HECIT;;Autres cultures (hors graminées et plantes pérennes)
+91094;Iris pale;IRIPA;;Autres cultures (hors graminées et plantes pérennes)
+91095;Ispaghul;PLAOV;;Autres cultures (hors graminées et plantes pérennes)
+91096;Jasmin officinal;1IASG;;Autres cultures (hors graminées et plantes pérennes)
+91097;Jusquiame noire;HSYNI;;Autres cultures (hors graminées et plantes pérennes)
+91098;Lamier blanc;LAMAL;;Autres cultures (hors graminées et plantes pérennes)
+91099;Laurier sauce;LURNO;;Autres cultures (hors graminées et plantes pérennes)
+91100;Lavande;LAVAN;;Autres cultures (hors graminées et plantes pérennes)
+91101;Lavandin;LAVIN;;Autres cultures (hors graminées et plantes pérennes)
+91102;Livèche officinale;LEWOF;;Autres cultures (hors graminées et plantes pérennes)
+91103;Lotier corniculé;LOTCO;;Autres cultures (hors graminées et plantes pérennes)
+91104;Marjolaine;MAJHO;;Autres cultures (hors graminées et plantes pérennes)
+91105;Marrube blanc;MAQVU;;Autres cultures (hors graminées et plantes pérennes)
+91106;Matricaire;MATCH;;Autres cultures (hors graminées et plantes pérennes)
+91107;Mauve;MALSI;;Autres cultures (hors graminées et plantes pérennes)
+91108;Mélilot officinal;MEUOF;;Autres cultures (hors graminées et plantes pérennes)
+91109;Mélisse officinale;MLSOF;;Autres cultures (hors graminées et plantes pérennes)
+91110;Menthe;1MENG;;Autres cultures (hors graminées et plantes pérennes)
+91111;Millepertuis perforé;HYPPE;;Autres cultures (hors graminées et plantes pérennes)
+91112;Mimosa;ACADA;;Autres cultures (hors graminées et plantes pérennes)
+91113;Monarde;1MOAG;;Autres cultures (hors graminées et plantes pérennes)
+91114;Onagre;OEOBI;;Autres cultures (hors graminées et plantes pérennes)
+91115;Origan;ORIVU;;Autres cultures (hors graminées et plantes pérennes)
+91116;Oseille;RUMAC;;Autres cultures (hors graminées et plantes pérennes)
+91117;Passiflore;PAQIN;;Autres cultures (hors graminées et plantes pérennes)
+91118;Pastel des teinturiers;ISATI;;Autres cultures (hors graminées et plantes pérennes)
+91119;Pavot de Californie;ESHCA;;Autres cultures (hors graminées et plantes pérennes)
+91120;Pavot somnifère;PAPSO;;Autres cultures (hors graminées et plantes pérennes)
+91121;Pensée sauvage;VIOTR;;Autres cultures (hors graminées et plantes pérennes)
+91122;Persil;PARCR;;Autres cultures (hors graminées et plantes pérennes)
+91123;Pervenche petite;VINMI;;Autres cultures (hors graminées et plantes pérennes)
+91124;Pied de chat;ANXDI;;Autres cultures (hors graminées et plantes pérennes)
+91125;Piloselle;HIEPI;;Autres cultures (hors graminées et plantes pérennes)
+91126;Pimprenelle;SANOF;;Autres cultures (hors graminées et plantes pérennes)
+91127;Plantain lancéolé;PLALA;;Autres cultures (hors graminées et plantes pérennes)
+91128;Psyllium de Provence;PLAIN;;Autres cultures (hors graminées et plantes pérennes)
+91129;Pyrèthre de Dalmatie;CHYCI;;Autres cultures (hors graminées et plantes pérennes)
+91130;Réglisse;GYCGL;;Autres cultures (hors graminées et plantes pérennes)
+91131;Ortie;URTDI;;Autres cultures (hors graminées et plantes pérennes)
+91132;Cardamone;ETACA;;Autres cultures (hors graminées et plantes pérennes)
+91133;Cannelle;CBNAL;;Autres cultures (hors graminées et plantes pérennes)
+10101;Installations de stockage de production d'origine végétale;3STORO;;
+10102;Installations de production d'origine végétale;3STRUO;;
+10103;Voiries;3STREO;X;
+10104;Support de culture;3GSUBO;;
+10105;Matériel de production d'origine végétale;3POTSO;;
+10106;Voies ferrées;3RAILO;X;
+10107;Zones non cultivées;3PNOCO;X;
+10108;Abords des zones cultivées;3FBORO;;
+27001;Vigne;VITVI;;Vigne
