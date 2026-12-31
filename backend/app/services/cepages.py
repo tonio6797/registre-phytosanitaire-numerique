@@ -4,7 +4,7 @@ import logging
 from collections import defaultdict
 from dataclasses import dataclass
 
-from sqlalchemy import delete, insert, select, update
+from sqlalchemy import delete, func, insert, select, update
 from sqlalchemy.orm import Session
 
 from app.adapters import cadastre, cvi
@@ -158,12 +158,15 @@ def importer(
     liens: dict[tuple[str, ...], set[int | None]] = defaultdict(set)
     for p in lister(db, etablissement_id):
         liens[_cle(vars(p))].add(p.parcelle_id)
+    # SQLite redonnerait les identifiants libérés : un onglet resté ouvert rattacherait alors
+    # d'autres plantations que celles qu'il affiche.
+    suivant = (db.scalar(select(func.max(Plantation.id))) or 0) + 1
     lignes = []
-    for p in lues.plantations:
+    for id, p in enumerate(lues.plantations, suivant):
         anciennes = liens.get(_cle(p), set())
         # Deux parcelles pour la même clé : c'est à l'exploitant de choisir.
         lien = next(iter(anciennes)) if len(anciennes) == 1 else None
-        lignes.append(p | {"etablissement_id": etablissement_id, "parcelle_id": lien})
+        lignes.append(p | {"id": id, "etablissement_id": etablissement_id, "parcelle_id": lien})
     db.execute(delete(Plantation).where(Plantation.etablissement_id == etablissement_id))
     db.execute(insert(Plantation), lignes)
     rattachees = sum(p["parcelle_id"] is not None for p in lignes)

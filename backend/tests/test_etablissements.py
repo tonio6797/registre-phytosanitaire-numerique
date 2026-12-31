@@ -154,3 +154,18 @@ def test_cite_par_un_brouillon(registre, prestataire):
     assert api.delete(f"{URL}/{prestataire}").status_code == 204
     # Une saisie restée dans un navigateur le cite encore : la réponse désigne le champ.
     assert registre.refus(prestataire_id=prestataire) == "prestataire_id"
+
+
+def test_une_exploitation_avec_un_registre_le_reste(registre):
+    """ADM-8 : en prestataire, son registre ne pourrait plus être exporté."""
+    adresse = f"/api/etablissements/{registre.id}"
+    refus = registre.compte.put(adresse, corps(type="prestataire"))
+    assert (refus.status_code, refus.json()["champ"]) == (409, "type")
+    assert registre.compte.put(adresse, corps(nom="Autre nom")).status_code == 200
+
+
+def test_type_corrigeable_sans_donnees(exploitant):
+    cree = exploitant.post("/api/etablissements", corps()).json()["id"]
+    change = exploitant.put(f"/api/etablissements/{cree}", corps(type="prestataire"))
+    assert change.status_code == 200
+    assert change.json()["type"] == "prestataire"

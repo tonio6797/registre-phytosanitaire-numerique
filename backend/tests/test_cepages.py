@@ -315,3 +315,12 @@ def test_autre_ecriture_de_la_reference_au_reimport(casier, commune):
 )
 def test_reference_cadastrale(reference, lue):
     assert cvi.decouper_reference(reference) == lue
+
+
+def test_ecran_perime_apres_un_nouvel_import(casier):
+    """Un onglet resté ouvert ne rattache pas les plantations d'un autre import (PAR-14)."""
+    casier.importer()
+    perimees = [p["id"] for p in casier.lister()]
+    casier.importer()
+    assert casier.rattacher(perimees[:1], casier.parcelles[0]).status_code == 409
+    assert all(p["parcelle_id"] is None for p in casier.lister())

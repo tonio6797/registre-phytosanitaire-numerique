@@ -104,6 +104,16 @@ def exploitation(db: Session, etablissement_id: int) -> Etablissement:
     return trouve
 
 
+def _a_un_registre(db: Session, etablissement_id: int) -> bool:
+    parcelle = select(Parcelle.id).where(
+        Parcelle.etablissement_id == etablissement_id, Parcelle.supprimee_le.is_(None)
+    )
+    return db.scalar(parcelle.limit(1)) is not None or any(
+        db.scalar(select(m.id).where(m.etablissement_id == etablissement_id).limit(1)) is not None
+        for m in (Intervention, Brouillon)
+    )
+
+
 def enregistrer(
     db: Session,
     *,
@@ -140,6 +150,18 @@ def enregistrer(
     doublon = db.scalar(select(Etablissement).where(Etablissement.siret == siret))
     if doublon is not None and doublon is not cible:
         raise ErreurMetier(f"Ce SIRET est déjà celui de « {doublon.nom} ».", "siret", 409)
+
+    if (
+        cible.type == TypeEtablissement.EXPLOITATION
+        and type != cible.type
+        and _a_un_registre(db, cible.id)
+    ):
+        raise ErreurMetier(
+            "Cette exploitation a des parcelles ou des traitements : elle ne peut pas devenir "
+            "prestataire, son registre ne pourrait plus être exporté.",
+            "type",
+            409,
+        )
 
     cible.siret, cible.nom, cible.type = siret, nom, type
     cible.pacage, cible.actif = pacage, actif
