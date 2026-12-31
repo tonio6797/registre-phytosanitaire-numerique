@@ -1,0 +1,29 @@
+# Registre phytosanitaire.
+# 1. Créez sur le NAS le dossier « registre » dans le dossier partagé « docker ».
+# 2. Collez ce fichier dans un nouveau projet et démarrez-le.
+# 3. Ouvrez http://ADRESSE-DU-NAS:8765 dans les 15 minutes.
+services:
+  registre:
+    image: ghcr.io/tonio6797/registre-phytosanitaire-numerique:latest
+    container_name: registre-phytosanitaire
+    restart: unless-stopped
+    ports:
+      # Si le port 8765 est déjà pris, changez seulement le premier nombre.
+      - "8765:8000"
+    volumes:
+      # À gauche des deux-points, le dossier du NAS qui reçoit les données. Il doit exister.
+      # Synology : /volume1/docker/registre
+      # QNAP     : /share/Container/registre
+      - /volume1/docker/registre:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    cap_add:
+      # Au démarrage seulement, pour prendre l'identité du propriétaire du dossier.
+      - CHOWN
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true

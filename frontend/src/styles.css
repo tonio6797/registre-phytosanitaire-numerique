@@ -1,0 +1,1762 @@
+/* Jetons : voir DESIGN-SYSTEM.md. Les composants n'utilisent que les rôles. */
+:root {
+  color-scheme: light;
+  --bg: #f4f6f3;
+  --surface: #ffffff;
+  --ink: #17211c;
+  --ink-muted: #4f5b54;
+  --line: #c9d1cb;
+  --control: #76837b;
+  --primary: #0b5c6b;
+  --on-primary: #ffffff;
+  --info-bg: #e1f0f3;
+  --danger: #a8261c;
+  --danger-bg: #fbe9e7;
+  --warning: #7a4b00;
+  --warning-bg: #fff1d6;
+  --success: #1c6438;
+  --success-bg: #e4f2e8;
+  --segment-fongicides: #257de0;
+  --segment-herbicides: #f47230;
+  --segment-biocontrole: #00b894;
+  --segment-insecticides: #f2a600;
+  --segment-autres: #ee7fac;
+  --vigne-bois: #d9c3a5;
+  --vigne-vert: #cfe3b4;
+  --vigne-pousse: #b3d089;
+  --vigne-duvet: #f3e9dc;
+  --vigne-etamine: #d9a400;
+  --vigne-mure: #7b4a86;
+  --vigne-seche: #ecc276;
+  --texte: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+}
+
+:root[data-theme="sombre"] {
+  color-scheme: dark;
+  --bg: #101613;
+  --surface: #19211d;
+  --ink: #edf2ee;
+  --ink-muted: #aebab2;
+  --line: #36423b;
+  --control: #7e8c84;
+  --primary: #6cc5d6;
+  --on-primary: #101613;
+  --info-bg: #10313a;
+  --danger: #ff9b90;
+  --danger-bg: #3a1a17;
+  --warning: #f2bd63;
+  --warning-bg: #35270c;
+  --success: #83d09c;
+  --success-bg: #15301f;
+  --segment-fongicides: #338ced;
+  --segment-herbicides: #e76624;
+  --segment-biocontrole: #00a888;
+  --segment-insecticides: #d28e05;
+  --segment-autres: #e24d8b;
+  --vigne-bois: #6b563b;
+  --vigne-vert: #3f5f2c;
+  --vigne-pousse: #5b8038;
+  --vigne-duvet: #a39583;
+  --vigne-etamine: #f0c14b;
+  --vigne-mure: #a06fb0;
+  --vigne-seche: #8f6420;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Rien ne doit se placer sous la barre d'action collée en bas. */
+html {
+  scroll-padding-block: 1rem 6.5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.0625rem/1.53 var(--texte);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+p,
+ul,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.22;
+}
+
+h1:focus {
+  outline: none;
+}
+
+h2 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.aide {
+  color: var(--ink-muted);
+  font-family: var(--texte);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+/* En-tête */
+
+.entete {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1rem;
+  min-height: 4rem;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.marque {
+  font-weight: 700;
+}
+
+.entete nav {
+  display: none;
+  flex-basis: 100%;
+}
+
+.entete nav.ouvert {
+  display: block;
+}
+
+.entete nav a {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0 0.75rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.entete nav a.active {
+  color: var(--primary);
+  font-weight: 700;
+  box-shadow: inset 4px 0 var(--primary);
+}
+
+.entete-actions {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.entete .bouton {
+  max-width: 100%;
+  padding-inline: 0.75rem;
+}
+
+.entete-campagne {
+  min-height: 3rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+}
+
+.entete-passee {
+  order: 1;
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.compte-nom {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.icone {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.deroulant {
+  min-width: 0;
+}
+
+.deroulant:first-child {
+  flex-shrink: 0;
+}
+
+.deroulant-contenu {
+  position: absolute;
+  z-index: 10;
+  /* Sous les boutons, même si la navigation est ouverte. */
+  top: 3.75rem;
+  right: 1rem;
+  width: 17rem;
+  max-width: calc(100% - 2rem);
+  padding: 0.5rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.deroulant-contenu > p {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+}
+
+.deroulant-contenu > :is(a, button) {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.deroulant-contenu > :is(a, button):hover {
+  background: var(--info-bg);
+}
+
+.deroulant-contenu [aria-pressed="true"] {
+  font-weight: 600;
+}
+
+.deroulant-contenu > button > span:first-of-type {
+  flex: 1;
+}
+
+.deroulant-contenu .aide {
+  display: block;
+  font-weight: 400;
+}
+
+/* Sur téléphone, « Menu » ferme la ligne et ouvre la navigation dessous. */
+@media (max-width: 69.99rem) {
+  .menu-bouton {
+    order: 1;
+  }
+
+  .entete-passee {
+    order: 3;
+  }
+
+  .entete nav {
+    order: 4;
+  }
+}
+
+/* La campagne et le nom de la personne prennent la place de la fin du titre, qui reste lue par un lecteur d'écran. */
+@media (max-width: 44.99rem), (min-width: 70rem) and (max-width: 77.99rem) {
+  .marque-suite {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+}
+
+/* Pas la place pour tout sur une ligne : la campagne passe dessous. */
+@media (max-width: 29.99rem) {
+  .entete-campagne {
+    order: 2;
+    margin: 0.5rem 50% 0 0;
+  }
+
+  .entete {
+    column-gap: 0.5rem;
+  }
+}
+
+@media (min-width: 70rem) {
+  .entete .menu-bouton {
+    display: none;
+  }
+
+  .entete nav,
+  .entete nav.ouvert {
+    display: flex;
+    flex-basis: auto;
+    margin-left: auto;
+  }
+
+  .entete nav a.active {
+    box-shadow: inset 0 -4px var(--primary);
+  }
+
+  .entete-actions {
+    flex: 0 1 auto;
+  }
+
+  .compte-nom {
+    max-width: 8rem;
+  }
+
+  .deroulant {
+    position: relative;
+  }
+
+  .deroulant-contenu {
+    top: calc(100% + 0.5rem);
+    right: 0;
+    max-width: none;
+  }
+}
+
+/* Page */
+
+.page {
+  display: grid;
+  gap: 1rem;
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.page > *,
+.formulaire > * {
+  min-width: 0;
+}
+
+.page > .bouton {
+  justify-self: start;
+}
+
+.retour {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-self: start;
+  min-height: 3rem;
+}
+
+.page-large > :not(.duo) {
+  max-width: 43rem;
+}
+
+/* Accueil */
+
+.page-large > .tuiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  align-items: start;
+  gap: 1rem;
+  max-width: none;
+}
+
+.tuile {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+  height: 100%;
+  align-content: start;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.tuile :is(h2, p) {
+  margin: 0;
+}
+
+.tuile h2 a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tuile h2 a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.tuile h2:not(:has(a)) {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+}
+
+.tuile :is(ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tuile-liste li {
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.tuile-fort {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Réglages */
+
+.page-large > .reglages {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 62rem;
+}
+
+.sommaire {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
+.sommaire a {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+}
+
+.rubriques,
+.rubrique {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.rubriques {
+  gap: 2.5rem;
+}
+
+.rubrique > * {
+  min-width: 0;
+}
+
+.rubrique > h2 {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 2px solid var(--ink);
+  font-size: 1.375rem;
+}
+
+.rubrique > .bouton {
+  justify-self: start;
+}
+
+.rubrique > .repli {
+  margin-top: 0;
+}
+
+/* Configuration pas à pas */
+
+.etapes-config ol {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etapes-config :is(a, .etape-fermee) {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.25rem;
+  min-height: 3rem;
+  padding: 0.5rem 0;
+  border-bottom: 4px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.etapes-config .etape-fermee {
+  color: var(--ink-muted);
+}
+
+.etapes-config .faite a {
+  border-color: var(--primary);
+}
+
+.etape-numero {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.etapes-config [aria-current="step"] {
+  font-weight: 600;
+}
+
+.etapes-config [aria-current="step"] .etape-numero {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* Les noms ne tiennent pas sur un téléphone : le titre de la page dit où l'on est. */
+.etape-nom {
+  display: none;
+}
+
+@media (min-width: 45rem) {
+  .etape-nom {
+    display: block;
+  }
+}
+
+.suite {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Carte et parcelles */
+
+.duo,
+.duo > * {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+/* La carte reste visible pendant que la liste défile. */
+.duo > :first-child {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  gap: 0.5rem;
+  margin-inline: -1rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.duo .carte-cadre {
+  height: 30vh;
+  min-height: 11rem;
+}
+
+/* Rien ne doit rester caché sous elle quand on arrive par la carte ou au clavier. */
+.duo .parcelles :is(li, input, a) {
+  scroll-margin-top: calc(max(30vh, 11rem) + 8rem);
+}
+
+.consigne {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+}
+
+.consigne-active {
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid var(--primary);
+  background: var(--surface);
+}
+
+/* En attente d'une parcelle touchée sur la carte. */
+.consigne .bouton[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* La ligne que la carte montre. */
+.fiches .champ-montre {
+  padding-left: 0.75rem;
+  border-left: 4px solid var(--primary);
+}
+
+/* Au rattachement, le nom de la ligne et son bouton sont au-dessus de la carte. */
+.duo .fiches :is(select, button) {
+  scroll-margin-top: calc(max(30vh, 11rem) + 12rem);
+}
+
+/* À l'import, le bouton et son message sont au-dessus de la carte. */
+.duo .apercu li {
+  scroll-margin-top: calc(max(30vh, 11rem) + 14rem);
+}
+
+/* Clavier ouvert ou écran couché : la place manque, la liste passe devant. */
+@media (max-width: 63.99rem) {
+  .duo:has(input:not([type="checkbox"], [type="radio"]):focus) > :first-child {
+    position: static;
+  }
+}
+
+@media (max-height: 30rem) {
+  .duo > :first-child {
+    position: static !important;
+  }
+}
+
+.carte {
+  position: relative;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.carte-cadre {
+  height: 45vh;
+  min-height: 16rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.carte-attente {
+  display: grid;
+  place-items: center;
+  color: var(--ink-muted);
+}
+
+.carte .maplibregl-ctrl-group button {
+  width: 3rem;
+  height: 3rem;
+}
+
+.carte .maplibregl-map {
+  font: inherit;
+}
+
+.carte .maplibregl-ctrl-attrib {
+  color: #17211c;
+  font-size: 0.8125rem;
+}
+
+.carte-boutons {
+  position: absolute;
+  top: 0.625rem;
+  left: 0.625rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.carte-fonds {
+  display: flex;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.carte-fonds button {
+  min-height: 3rem;
+  padding: 0 0.75rem;
+  border: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 1rem/1 var(--texte);
+  cursor: pointer;
+}
+
+.carte-fonds button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.carte-fonds button:focus-visible {
+  outline-offset: -5px;
+  outline-color: currentColor;
+}
+
+.compteur {
+  font-weight: 700;
+}
+
+.rangee {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pastille[aria-pressed="true"] {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+  background: var(--info-bg);
+}
+
+.parcelles {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.parcelles > li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.parcelles .case {
+  flex: 1;
+  min-width: 0;
+  padding-inline: 0.25rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.parcelles li:has(input[type="checkbox"]:checked) {
+  background: var(--info-bg);
+}
+
+.etapes {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.parcelles.apercu > li {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 0.25rem;
+}
+
+/* Boutons */
+
+.bouton {
+  display: inline-grid;
+  place-items: center;
+  min-height: 3rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 1rem/1.25 var(--texte);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton > span {
+  grid-area: 1 / 1;
+}
+
+.bouton:hover {
+  border-color: var(--primary);
+}
+
+.bouton-principal {
+  min-height: 3.5rem;
+  padding-inline: 1.5rem;
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.bouton[aria-disabled="true"] {
+  cursor: progress;
+}
+
+/* Sur téléphone, l'action reste sous le pouce. */
+.barre-action {
+  position: sticky;
+  bottom: 0;
+  margin-inline: -1rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+.barre-action .bouton {
+  width: 100%;
+}
+
+.telechargement {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.telechargement .aide:empty {
+  display: none;
+}
+
+/* Champs */
+
+.formulaire {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.champ {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.champ label,
+.choix legend {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.375;
+}
+
+.champ :is(input, select) {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-family: var(--texte);
+}
+
+.champ input.mono {
+  font-family: var(--mono);
+}
+
+.champ input[aria-invalid="true"] {
+  border: 2px solid var(--danger);
+}
+
+.erreur-champ {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.choix {
+  display: grid;
+  gap: 0.5rem;
+  border: 0;
+}
+
+.choix legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+
+.choix label,
+.case {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.choix label:has(:checked) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+  background: var(--info-bg);
+}
+
+.option-mesuree {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.option-mesuree strong:last-child:not(:first-child) {
+  flex: none;
+}
+
+.choix label > span {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Un champ qui complète le choix du dessus n'est pas une option. */
+.choix .champ {
+  padding-left: 3rem;
+}
+
+.choix .champ label {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.choix input[type="radio"],
+.case input {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+.choix .aide,
+.case .aide {
+  display: block;
+}
+
+/* Recherche d'entreprise */
+
+.recherche ul {
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.recherche li {
+  display: grid;
+  padding: 0.75rem;
+  cursor: pointer;
+}
+
+.recherche li + li {
+  border-top: 1px solid var(--line);
+}
+
+.recherche li:hover,
+.recherche li[aria-selected="true"] {
+  background: var(--info-bg);
+}
+
+.recherche li[aria-selected="true"] {
+  box-shadow: inset 4px 0 var(--primary);
+}
+
+/* Les propositions passent avant le bouton d'enregistrement. */
+.formulaire:has(.recherche [aria-expanded="true"]) .barre-action {
+  position: static;
+}
+
+/* Deux formulaires sur une page : un bouton collé en bas couvrirait les champs de l'autre. */
+.page:has(> .formulaire ~ .formulaire) .barre-action {
+  position: static;
+  padding-block: 0;
+  border: 0;
+}
+
+.fiche-adresse,
+.ligne {
+  display: block;
+}
+
+.etat-recherche:empty {
+  display: none;
+}
+
+/* Saisie d'un traitement */
+
+.section {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.section > .bouton,
+.saisie > .bouton,
+.ajout-produit > .lien,
+.produit-saisi > .bouton {
+  justify-self: start;
+}
+
+.lien {
+  min-height: 3rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--primary);
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.lecteur-seul {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.avec-unite {
+  position: relative;
+}
+
+.avec-unite span {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  translate: 0 -50%;
+  color: var(--ink-muted);
+  pointer-events: none;
+}
+
+.avec-unite:has(span) input {
+  padding-right: 4rem;
+}
+
+.champ textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  resize: vertical;
+}
+
+.deux-champs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.deux-champs > * {
+  min-width: 0;
+}
+
+.produits-saisis,
+.propositions,
+.surfaces,
+.registre {
+  list-style: none;
+}
+
+.produit-saisi {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.produits-saisis {
+  border-bottom: 1px solid var(--line);
+}
+
+.produit-titre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.produit-titre .aide {
+  display: block;
+}
+
+.ajout-produit {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.propositions .bouton {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  justify-items: start;
+  text-align: left;
+}
+
+.propositions .aide {
+  display: block;
+  font-weight: 400;
+}
+
+.surfaces li {
+  display: grid;
+  grid-template-columns: 1fr 5rem;
+  gap: 0.5rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.surfaces select {
+  height: 3rem;
+  margin-top: 1.625rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.points {
+  padding-left: 1.25rem;
+}
+
+/* Stade de la vigne */
+
+.stades {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.etapes-vigne,
+.choix-stade {
+  min-width: 0;
+  border: 0;
+}
+
+.etapes-vigne {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.etapes-vigne legend,
+.choix-stade legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+
+.etapes-vigne input,
+.vignette input {
+  position: absolute;
+  opacity: 0;
+}
+
+.etapes-vigne label:has(:checked),
+.vignette:has(:checked) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 2px var(--primary);
+  background: var(--info-bg);
+}
+
+.etapes-vigne label:has(:focus-visible),
+.vignette:has(:focus-visible) {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.choix-stade {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.vignettes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0.5rem;
+}
+
+.vignette {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-content: start;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--surface);
+  text-align: center;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.vignette .mono {
+  font-weight: 700;
+}
+
+.autres-stades {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.bbch {
+  width: 100%;
+  max-width: 8rem;
+  overflow: hidden;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bbch .bois {
+  fill: var(--vigne-bois);
+}
+
+.bbch .bois-jeune {
+  stroke: var(--vigne-bois);
+  stroke-width: 5;
+}
+
+.bbch .pousse {
+  stroke: var(--vigne-pousse);
+  stroke-width: 5;
+}
+
+.bbch .feuille,
+.bbch .baie-verte,
+.bbch .bouton-floral {
+  fill: var(--vigne-vert);
+}
+
+.bbch .duvet {
+  fill: var(--vigne-duvet);
+}
+
+.bbch .etamine {
+  fill: var(--vigne-etamine);
+  stroke: none;
+}
+
+.bbch .baie-mure {
+  fill: var(--vigne-mure);
+}
+
+.bbch .feuille-seche {
+  fill: var(--vigne-seche);
+}
+
+.bbch .reflet {
+  stroke: var(--surface);
+  stroke-width: 1.3;
+}
+
+/* Registre */
+
+.registre {
+  border-top: 1px solid var(--line);
+}
+
+.registre li {
+  border-bottom: 1px solid var(--line);
+}
+
+.registre a {
+  display: block;
+  padding: 0.75rem 0.5rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.registre a:hover {
+  background: var(--info-bg);
+}
+
+.registre strong {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.annulee .ligne {
+  color: var(--ink-muted);
+  text-decoration: line-through;
+}
+
+.detail {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* Messages */
+
+.message {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 6px;
+}
+
+.message-icone {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.625rem;
+  height: 1.625rem;
+  border: 2px solid;
+  border-radius: 50%;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.message-information {
+  background: var(--info-bg);
+}
+
+.message-avertissement {
+  background: var(--warning-bg);
+}
+
+.message-erreur {
+  background: var(--danger-bg);
+}
+
+.message-succes {
+  background: var(--success-bg);
+}
+
+.message-information :is(strong, .message-icone) {
+  color: var(--primary);
+}
+
+.message-avertissement :is(strong, .message-icone) {
+  color: var(--warning);
+}
+
+.message-erreur :is(strong, .message-icone) {
+  color: var(--danger);
+}
+
+.message-succes :is(strong, .message-icone) {
+  color: var(--success);
+}
+
+/* Situation d'un produit : toujours un mot, la couleur ne fait que l'appuyer. */
+
+.situation {
+  display: block;
+  font-weight: 600;
+}
+
+.situation-ouverte {
+  color: var(--success);
+}
+
+.situation-limitee {
+  color: var(--warning);
+}
+
+.situation-fermee {
+  color: var(--danger);
+}
+
+.resultats {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.resultats li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.resultats :is(a, .absent) {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 0.5rem;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.resultats a:hover {
+  background: var(--info-bg);
+}
+
+.resultats strong {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Listes */
+
+.periode {
+  display: grid;
+  gap: 0.75rem;
+  border: 0;
+}
+
+.periode legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.periode .champ {
+  flex: 1 1 8.5rem;
+  max-width: 14rem;
+}
+
+.fiches {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.fiches li {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.fiches .bouton {
+  justify-self: start;
+}
+
+.fiche-titre {
+  display: block;
+}
+
+.vide {
+  padding: 1.5rem 0;
+  border-block: 1px solid var(--line);
+}
+
+.donnees {
+  display: grid;
+  gap: 0 1rem;
+}
+
+.donnees dt {
+  color: var(--ink-muted);
+}
+
+.donnees dd {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.donnee {
+  display: contents;
+}
+
+.donnees .aide,
+.donnees .phrases {
+  font-weight: 400;
+}
+
+.donnees .phrases li + li {
+  margin-top: 0.5rem;
+}
+
+.formulaire > .debut {
+  justify-self: start;
+}
+
+.fiches .champ {
+  margin-top: 0.75rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem 0.5rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+}
+
+tbody th {
+  font-weight: 600;
+}
+
+.repli {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.repli summary {
+  display: list-item;
+  padding: 0.75rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtres {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  gap: 1rem 0.5rem;
+  align-items: start;
+  padding-bottom: 1rem;
+}
+
+.filtre-texte {
+  grid-column: 1 / -1;
+}
+
+.filtres :is(input, select) {
+  width: 100%;
+  min-width: 0;
+}
+
+/* IFT */
+
+.chiffre {
+  display: block;
+  margin-top: 1rem;
+  font: 700 2.5rem/1.1 var(--texte);
+}
+
+.segments {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.segments li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 1rem;
+}
+
+.segments strong,
+.chiffres :is(td, thead th:not(:first-child)) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.chiffres td {
+  white-space: nowrap;
+}
+
+.chiffres tbody > tr > * {
+  vertical-align: middle;
+}
+
+.segments ~ ul {
+  margin-top: 1rem;
+}
+
+.repli > p + .periode {
+  margin-top: 1rem;
+}
+
+.repli > .fiches {
+  margin: 1rem 0;
+}
+
+.barre {
+  grid-column: 1 / -1;
+  height: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.barre > span {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  background: var(--control);
+}
+
+.barre > .segment-fongicides {
+  background: var(--segment-fongicides);
+}
+
+.barre > .segment-herbicides {
+  background: var(--segment-herbicides);
+}
+
+.barre > .segment-biocontrole {
+  background: var(--segment-biocontrole);
+}
+
+.barre > .segment-insecticides {
+  background: var(--segment-insecticides);
+}
+
+.barre > .segment-autres {
+  background: var(--segment-autres);
+}
+
+.total > * {
+  border-top: 2px solid var(--control);
+  font-weight: 700;
+}
+
+.lien-ligne {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  margin-block: -0.5rem;
+}
+
+.defile {
+  overflow-x: auto;
+}
+
+.operation {
+  margin-block: 0.25rem;
+  font-weight: 600;
+}
+
+.vendange {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem 1rem;
+}
+
+.periode .vendange .champ {
+  flex: 0 1 20rem;
+  max-width: none;
+}
+
+/* Carte et liste côte à côte. */
+
+@media (min-width: 64rem) {
+  .page-large > .reglages {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .sommaire {
+    position: sticky;
+    top: 1rem;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-self: start;
+  }
+
+  .page-large {
+    max-width: 80rem;
+  }
+
+  .duo {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .duo > * {
+    flex: 1 1 0;
+  }
+
+  .duo > :first-child {
+    margin: 0;
+    padding: 1rem 0;
+    border: 0;
+  }
+
+  .duo .carte-cadre {
+    height: calc(100vh - 9rem);
+  }
+
+  .duo > :first-child > .bouton-principal {
+    align-self: flex-start;
+  }
+
+  .duo > :has(> .bouton-principal) .carte-cadre {
+    height: calc(100vh - 11rem);
+  }
+
+  .duo > :has(> .consigne) .carte-cadre {
+    height: calc(100vh - 14.5rem);
+  }
+
+  .duo .parcelles :is(li, input, a),
+  .duo .fiches :is(select, button),
+  .duo .apercu li {
+    scroll-margin-top: 1rem;
+  }
+}
+
+/* Ordinateur */
+
+@media (min-width: 45rem) {
+  .barre-action {
+    position: static;
+    margin: 0;
+    padding: 0.5rem 0;
+    border: 0;
+  }
+
+  .barre-action .bouton {
+    width: auto;
+  }
+
+  .fiches li {
+    grid-template-columns: 1fr auto 9rem;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .fiches .bouton {
+    justify-self: end;
+  }
+
+  .fiches-simples li {
+    grid-template-columns: 1fr;
+  }
+
+  .donnees {
+    grid-template-columns: max-content 1fr;
+  }
+}
+
+.a-verifier {
+  color: var(--warning);
+}

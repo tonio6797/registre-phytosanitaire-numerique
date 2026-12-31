@@ -1,0 +1,36 @@
+name: Nettoyer les images
+
+on:
+  workflow_dispatch:
+    inputs:
+      supprimer:
+        description: Supprimer. Sans cette case, la liste est seulement affichée.
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Pas de groupe commun avec image.yml : une publication en attente pourrait y être annulée.
+# C'est le script qui s'arrête si une publication est en cours.
+concurrency:
+  group: nettoyer-images
+
+jobs:
+  nettoyer:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Lister, et supprimer si demandé
+        run: python3 -I .github/scripts/nettoyer_images.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SUPPRIMER: ${{ inputs.supprimer }}

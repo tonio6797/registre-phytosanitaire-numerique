@@ -1,0 +1,51 @@
+code;libelle
+Stade 0;Développement des bourgeons
+00;dormance : les bourgeons d’hiver sont pointus à arrondis, suivant la variété ils sont brun clair à foncé et les écailles sont plus ou moins appliquées aux bourgeons
+01;début du gonflement des bourgeons : les bourgeons s’allongent à l’intérieur des écailles
+03;fin du gonflement des bourgeons, les bourgeons ne sont pas encore verts
+05;«stade de la bourre» : une protection cotonneuse est nettement visible
+07;début de l’éclatement des bourgeons : l’extrémité verte de la jeune pousse est juste visible
+08;débourrement: l’extrémité verte de la jeune pousse est nettement visible
+Stade 1;Développement des feuilles
+11;première feuille étalée et écartée de la pousse
+12;2 feuilles étalées
+13;3 feuilles étalées
+14;4 feuilles étalées
+15;5 feuilles étalées
+16;6 feuilles étalées
+17;7 feuilles étalées
+18;8 feuilles étalées
+19;9 ou davantage de feuilles sont étalées
+Stade 5;Apparition de l’inflorescence
+53;les grappes (inflorescences) sont nettement visibles
+55;les grappes augmentent de taille, les boutons floraux sont agglomérés
+57;les grappes sont bien développées, les fleurs se séparent
+Stade 6;Floraison
+60;les premiers capuchons floraux se séparent du réceptacle
+61;début de la floraison: 10% des capuchons floraux sont tombés
+62;20% des capuchons floraux sont tombés
+63;floraison partielle : 30% des capuchons floraux sont tombés
+64;40% des capuchons floraux sont tombés
+65;mi-floraison : 50% des capuchons floraux sont tombés
+66;60% des capuchons floraux sont tombés
+67;70% des capuchons floraux sont tombés
+68;la floraison s’achève: 80% des capuchons floraux sont tombés
+69;fin de la floraison
+Stade 7;Développement du fruit
+71;nouaison : début du développement des fruits, toutes les pièces florales sont tombées
+73;les fruits (baies) ont la grosseur de plombs de chasse, les grappes commencent à s’incliner vers le bas
+75;les baies ont la grosseur de petit-pois, les grappes sont en position verticale
+77;début de la fermeture de la grappe (les baies commencent à se toucher)
+79;la fermeture de la grappe est complète, les fruits ont fini de grossir
+Stade 8;Maturation du fruit
+81;début de la maturation : les baies commencent à s’éclaircir et/ou à changer de couleur
+83;eclaircissement et/ou changement de couleur en cours
+85;véraison : les baies deviennent molles au toucher
+89;les baies sont mûres pour la vendange
+Stade 9;Sénescence ou début du repos végétatif
+91;après la vendange: l’aoûtement du bois est terminé
+92;début de la coloration des feuilles
+93;début de la chute des feuilles
+95;50% des feuilles sont tombées
+97;fin de la chute des feuilles
+99;baies mûres en phase de conservation
